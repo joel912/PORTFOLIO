@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "targets": [
+    "index.html"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "index.html",
+      "file": "index.html",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
+      "line": 6,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#",
+      "line": 77,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#",
+      "line": 77,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/joel912",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.linkedin.com/in/joel-s-53a088360",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://leetcode.com/u/f1LmIh7Ust/",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.geeksforgeeks.org/profile/joelhehehnre",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://x.com/loxeanime1",
+      "line": 78,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/joel912",
+      "line": 92,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/joel912",
+      "line": 95,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#java",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#python",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#javascript",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#c",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#sql",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#html5",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#css",
+      "line": 107,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#fastapi",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#springboot",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#api",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#langchain",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#llm",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#prompt",
+      "line": 108,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#react",
+      "line": 109,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#tailwindcss",
+      "line": 109,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#vite",
+      "line": 109,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#mysql",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#postgresql",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#sqlite",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#mongodb",
+      "line": 110,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#docker",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#git",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#github",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#postman",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#socketdotio",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#linux",
+      "line": 111,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#algorithms",
+      "line": 112,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#oop",
+      "line": 112,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "assets/skill-logos.svg#database",
+      "line": 112,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "link",
+      "value": "#",
+      "line": 125,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ix",
+      "line": 70,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "clk",
+      "line": 74,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "tt",
+      "line": 74,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "kp",
+      "line": 74,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "experience",
+      "line": 80,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "projects",
+      "line": 89,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "bookGradient",
+      "line": 93,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "activity",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "hm",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ghc",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gs",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gm",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ga",
+      "line": 98,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "dsa",
+      "line": 100,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "lcs",
+      "line": 101,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "lct",
+      "line": 101,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "be",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ce",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "bm",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "cm",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "bh",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "ch",
+      "line": 102,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gfs",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gft",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gfc",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "gfb",
+      "line": 104,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "skills",
+      "line": 106,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "education",
+      "line": 114,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "highlights",
+      "line": 119,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "visit-count",
+      "line": 121,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "talk",
+      "line": 124,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "te",
+      "line": 125,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "tc",
+      "line": 125,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "tl",
+      "line": 125,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "pal",
+      "line": 126,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "pi",
+      "line": 126,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "pl",
+      "line": 126,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "cursor-leaves",
+      "line": 127,
+      "file": "index.html"
+    },
+    {
+      "kind": "id",
+      "value": "cursor-maple-leaf",
+      "line": 128,
+      "file": "index.html"
+    }
+  ]
+}
